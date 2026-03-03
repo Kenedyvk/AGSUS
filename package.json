@@ -1,0 +1,9 @@
+{
+  "name": "agsus-estudos-site",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npx vercel dev",
+    "start": "npx vercel dev"
+  }
+}

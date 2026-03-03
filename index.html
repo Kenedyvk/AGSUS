@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AgSUS 26 UGP/UAC — Painel + Estudos + IA</title>
+  <link rel="stylesheet" href="./assets/styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo">AgSUS</div>
+        <div>
+          <h1>AgSUS 26 UGP/UAC — Painel do Edital + Sistema de Estudos</h1>
+          <p class="sub">
+            Nível Superior (Cargos 1–17) + Plano + IA 24h • Fonte: edital Cebraspe
+          </p>
+        </div>
+      </div>
+
+      <nav class="tabs" id="tabs"></nav>
+    </div>
+  </header>
+
+  <main class="wrap main">
+    <section class="card">
+      <div class="row row-gap">
+        <span class="badge" id="tag">CARREGANDO…</span>
+        <span class="pill" id="hint">—</span>
+      </div>
+      <div id="content" class="content"></div>
+    </section>
+
+    <!-- Chat IA -->
+    <button class="chat-fab" id="chatOpen" aria-label="Abrir chat">IA</button>
+    <div class="chat" id="chat">
+      <div class="chat-head">
+        <div>
+          <b>Suporte IA (24h)</b>
+          <div class="muted small">Tira-dúvidas do edital e do plano</div>
+        </div>
+        <button class="btn" id="chatClose">Fechar</button>
+      </div>
+
+      <div class="chat-body" id="chatBody"></div>
+
+      <div class="chat-foot">
+        <input id="chatInput" type="text" placeholder="Ex: Quais são os requisitos do Cargo 15?"/>
+        <button class="btn primary" id="chatSend">Enviar</button>
+      </div>
+
+      <div class="chat-note">
+        <span class="muted small">
+          Modo offline (FAQ) sempre funciona. Para IA completa, publique no Vercel e configure OPENAI_API_KEY.
+        </span>
+      </div>
+    </div>
+  </main>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>

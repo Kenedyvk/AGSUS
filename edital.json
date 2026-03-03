@@ -1,0 +1,62 @@
+{
+  "concurso": {
+    "titulo": "AgSUS 26 UGP/UAC — Edital PSS nº 2/2026",
+    "banca": "Cebraspe",
+    "links": {
+      "pagina": "https://www.cebraspe.org.br/concursos/AGSUS_26_UGP_UAC",
+      "edital_pdf": "https://cdn.cebraspe.org.br/concursos/agsus_26_ugp_uac/arquivos/37A829299443FD7BB7F30518D871DA6076A661C2728747BE8D3ABC982510CA04.pdf",
+      "agsus_retificacoes": "https://agenciasus.org.br/trabalhe-conosco/edital-de-processo-seletivo-simplificado-no-2-2026/"
+    }
+  },
+  "prova": {
+    "total_itens": 40,
+    "estrutura": [
+      { "area": "Normativos da AgSUS", "itens": 10 },
+      { "area": "SUS", "itens": 10 },
+      { "area": "Conhecimentos específicos", "itens": 20 }
+    ],
+    "modelo": "Prova objetiva on-line (remota), via sistema de testes eletrônicos do Cebraspe."
+  },
+  "nivel_superior": {
+    "salario_base": "R$ 8.800,00 + benefícios",
+    "carga_horaria": "40 horas semanais presenciais",
+    "cargos": [
+      {
+        "codigo": 13,
+        "nome": "Assistente de Projeto – Cotação de Preços",
+        "unidade": "UAC — Sede AgSUS (Brasília/DF)",
+        "requisitos": "Graduação em Administração, Economia, Ciências Contábeis, Logística ou afins (MEC) + experiência em compras/cotações/negociações.",
+        "atribuicoes": "Apoiar requisições de compras/contratações; levantar necessidades; solicitar cotações/pesquisas; organizar documentação para eficiência das contratações."
+      },
+      {
+        "codigo": 14,
+        "nome": "Assistente de Projeto – Cotação de Preços em Obras e Serviços de Engenharia",
+        "unidade": "UAC — Sede AgSUS (Brasília/DF)",
+        "requisitos": "Engenharia Civil/Elétrica ou Arquitetura (MEC) + experiência profissional em obras públicas.",
+        "atribuicoes": "Planejar/contratar/fiscalizar obras e serviços, assegurando viabilidade técnica, legal e financeira."
+      },
+      {
+        "codigo": 15,
+        "nome": "Assistente de Projeto – Dados (Excel/BI/Programação/IA)",
+        "unidade": "UAC — Sede AgSUS (Brasília/DF)",
+        "requisitos": "Graduação em Estatística, Ciência de Dados, TI ou Administração (MEC) + experiência profissional na área.",
+        "atribuicoes": "Transformar dados em informações estratégicas, com análises, dashboards e automações com BI e IA."
+      },
+      {
+        "codigo": 16,
+        "nome": "Assistente de Projeto – Elaboração Contratual",
+        "unidade": "UAC — Sede AgSUS (Brasília/DF)",
+        "requisitos": "Graduação em Administração, Direito ou correlatas (MEC) + experiência em licitações/contratos e elaboração/revisão de minutas e matriz de riscos.",
+        "atribuicoes": "Elaborar/revisar/adequar minutas contratuais, assegurando conformidade legal e mitigação de riscos."
+      },
+      {
+        "codigo": 17,
+        "nome": "Assistente de Projeto – Licitações e Serviços Terceirizados",
+        "unidade": "UAC — Sede AgSUS (Brasília/DF)",
+        "requisitos": "Graduação em Administração, Gestão Pública ou afins (MEC) + experiência em análise de custos de terceirização.",
+        "atribuicoes": "Conduzir contratações de serviços terceirizados, garantindo conformidade legal/trabalhista e econômico-financeira."
+      }
+    ],
+    "observacao": "O edital traz também cargos 1–12 (UGP). Você pode completar este JSON adicionando os cargos restantes no mesmo formato."
+  }
+}
